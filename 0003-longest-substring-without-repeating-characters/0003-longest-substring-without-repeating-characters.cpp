@@ -1,18 +1,15 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        int left = 0 ; 
-        int maxi = 0 ;
-        unordered_set<char>st;
-        for (int i = 0 ; i<s.size(); i++){
-            while(st.find(s[i])!=st.end()){
-                st.erase(s[left]);
-                left++;
-            }
-            st.insert(s[i]);
-            maxi = max(maxi , i-left+1);
-
+        vector<int> last(256, -1);
+        int start = 0;
+        int best = 0;
+        for (int i = 0; i < (int)s.size(); ++i) {
+            unsigned char c = s[i];
+            start = max(start, last[c] + 1);
+            last[c] = i;
+            best = max(best, i - start + 1);
         }
-        return maxi;
+        return best;
     }
 };
