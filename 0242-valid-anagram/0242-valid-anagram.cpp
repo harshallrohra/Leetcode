@@ -1,18 +1,18 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        if (s.size()!=t.size()){
-            return false;
-        }
-        int freq[26]={0};
+        int mpp[26]={0};
         for(int i = 0 ; i<s.size() ; i++){
-            freq[s[i]-'a']++;
-            freq[t[i]-'a']--;
+            mpp[s[i]-'a']++;
         }
-        for(int i = 0 ; i<26 ; i++){
-            if (freq[i]!=0) return false;
+        for(int i = 0 ; i<t.size() ; i++){
+            mpp[t[i]-'a']--;
+        }
+        for(auto it: mpp){
+            if (it!=0){
+                return false;
+            }
         }
         return true;
-        
     }
 };
