@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/harshallrohra/Leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshallrohra/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0141-linked-list-cycle](https://github.com/harshallrohra/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/harshallrohra/Leetcode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/harshallrohra/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/harshallrohra/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/harshallrohra/Leetcode/tree/master/0242-valid-anagram) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/harshallrohra/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/harshallrohra/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/harshallrohra/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/harshallrohra/Leetcode/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/harshallrohra/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/harshallrohra/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/harshallrohra/Leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshallrohra/Leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/harshallrohra/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/harshallrohra/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0981-time-based-key-value-store](https://github.com/harshallrohra/Leetcode/tree/master/0981-time-based-key-value-store) |
@@ -374,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/harshallrohra/Leetcode/tree/master/0141-linked-list-cycle) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/harshallrohra/Leetcode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
