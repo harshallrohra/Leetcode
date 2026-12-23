@@ -10,17 +10,18 @@
  * };
  */
 class Solution {
+    int best;
+    int gain(TreeNode* n) {
+        if (!n) return 0;
+        int l = max(0, gain(n->left));
+        int r = max(0, gain(n->right));
+        best = max(best, n->val + l + r);
+        return n->val + max(l, r);
+    }
 public:
     int maxPathSum(TreeNode* root) {
-        int maxi=INT_MIN;
-        f(root , maxi);
-        return maxi;
-    }
-    int f (TreeNode* root, int &maxi){
-        if (root == 0) return 0;
-        int left = max(0, f(root->left,maxi));
-        int right = max(0, f(root->right , maxi));
-        maxi = max(left+right+root->val , maxi);
-        return max(left , right)+root->val;
+        best = INT_MIN;
+        gain(root);
+        return best;
     }
 };
